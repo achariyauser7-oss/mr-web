@@ -1,0 +1,20 @@
+<p style="text-align:left;">Left</p>
+<p style="text-align:center;">Center</p>
+<p style="text-align:right;">Right</p>
+<p><a style="text-decoration:none;" href="/">Link with no underline...</a></p>
+<p style="text-decoration:underline;">Normal text with underline</p>
+<p style="text-decoration:line-through;">Text with a line through the middle</p>
+<p style="text-decoration:overline;">Text with an overline</p>
+<p style="text-decoration:blink;">Blinking text (doesn't work on all browsers)</p>
+<p style="text-indent:18px;width:200px;">The first line of this paragraph is indented by 18 pixels. Each subsequent line is not indented.</p>
+<p style="text-indent:2.8em;width:200px;">The first line of this paragraph is indented by 2.8 em. An em defines the proportion of the letter width and height with respect to the point size of the current font.</p>
+<p style="text-indent:35%;width:200px;">The first line of this paragraph is indented by 35% (i.e. 35% of the containing block - not this paragraph).</p>
+<p style="text-indent:-8px;width:200px;">The first line of this paragraph is indented by a negative amount (-8 pixels). </p>
+<p style="font-size:18px;color:orange;text-shadow:1px 1px 1px #666;">Drop shadow 1</p>
+<p style="font-size:18px;color:orange;text-shadow:1px 1px 1px #000;">Drop shadow 2</p>
+<p style="font-size:18px;text-shadow:4px 4px 4px #666;">Drop shadow 3</p>
+<p style="font-size:18px;color:orange;text-shadow:4px 4px 8px #666;">Drop shadow 4</p>
+<p style="font-size:18px;color:#fff;text-shadow:1px 1px 8px #000;">Drop shadow 5</p>
+<p style="text-transform:capitalize;">capitalized text (also known as title case)</p>
+<p style="text-transform:uppercase;">uppercase text</p>
+<p style="text-transform:lowercase;">TALK QUIETLY</p>
